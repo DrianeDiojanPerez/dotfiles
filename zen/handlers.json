@@ -1,0 +1,85 @@
+{
+  "defaultHandlersVersion": {},
+  "mimeTypes": {
+    "application/pdf": {
+      "action": 3,
+      "extensions": [
+        "pdf"
+      ]
+    },
+    "image/webp": {
+      "action": 3,
+      "extensions": [
+        "webp"
+      ]
+    },
+    "image/avif": {
+      "action": 3,
+      "extensions": [
+        "avif"
+      ]
+    },
+    "image/jxl": {
+      "action": 3,
+      "extensions": [
+        "jxl"
+      ]
+    },
+    "application/vnd.openxmlformats-officedocument.wordprocessingml.document": {
+      "action": 0,
+      "extensions": [
+        "docx"
+      ]
+    }
+  },
+  "schemes": {
+    "mailto": {
+      "handlers": [
+        null,
+        {
+          "name": "Gmail",
+          "uriTemplate": "https://mail.google.com/mail/?extsrc=mailto&url=%s"
+        },
+        {
+          "name": "0.email",
+          "uriTemplate": "https://0.email/api/mailto-handler?mailto=%s"
+        }
+      ],
+      "action": 4,
+      "ask": true
+    },
+    "onepassword": {
+      "action": 4
+    },
+    "help": {
+      "action": 4
+    },
+    "me.blueone.linux": {
+      "action": 4
+    },
+    "zoommtg": {
+      "action": 4
+    },
+    "magnet": {
+      "action": 4,
+      "ask": true
+    },
+    "tel": {
+      "action": 4,
+      "ask": true
+    },
+    "ms-powerpoint": {
+      "action": 4
+    },
+    "paper": {
+      "action": 4
+    },
+    "t3code": {
+      "action": 4
+    },
+    "whatsapp": {
+      "action": 4
+    }
+  },
+  "isDownloadsImprovementsAlreadyMigrated": false
+}
