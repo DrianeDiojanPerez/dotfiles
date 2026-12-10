@@ -5,12 +5,14 @@ These rules apply to ANY code change, no matter how small. You MUST follow them 
 ## Branching
 
 1. Never commit directly to the default branch (`master` or `main`).
-2. Always start from an up to date default branch:
-   ```
-   git checkout master && git pull
-   ```
-   Use `master` instead of `main` when that is the default branch.
-3. Create a new branch named `<short-kebab-description>-cl`, for example `fix-login-redirect-cl`. Do not prefix it with `feat/`, `fix/`, or any other type. Use the plain kebab name only.
+2. Never use git worktrees. Work only in the main checkout of the repo.
+3. Before any change, check the current branch with `git branch --show-current`.
+   - If it is the default branch (`master` or `main`), pull it and create the new branch from it:
+     ```
+     git pull && git checkout -b <name>-cl
+     ```
+   - If it is NOT the default branch, stop and ask me first: start a new branch from the default branch, or build on the current branch? Do not guess. Wait for my answer.
+4. Create a new branch named `<short-kebab-description>-cl`, for example `fix-login-redirect-cl`. Do not prefix it with `feat/`, `fix/`, or any other type. Use the plain kebab name only.
 
 ## Commits
 
