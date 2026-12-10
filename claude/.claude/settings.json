@@ -10,7 +10,7 @@
   },
   "includeCoAuthoredBy": false,
   "includeGitInstructions": true,
-  "model": "opus",
+  "model": "fable",
   "hooks": {
     "PostToolUse": [
       {
