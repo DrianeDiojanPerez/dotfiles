@@ -30,6 +30,7 @@ hl.on("hyprland.start", function()
     hl.exec_cmd("zen-browser")
     hl.exec_cmd("thunderbird")
     hl.exec_cmd("swayosd-server")
+    hl.exec_cmd("systemctl --user start hyprpolkitagent")
     hl.exec_cmd("waybar & swaync & flameshot & hypridle & blueman-applet")
 end)
 
@@ -234,3 +235,9 @@ hl.window_rule({ match = { class = "mpv" }, pin = true })
 hl.window_rule({ match = { class = "Impala" }, float = true })
 hl.window_rule({ match = { class = "Impala" }, center = true })
 hl.window_rule({ match = { class = "Impala" }, size = "800 600" })
+
+-- Android emulator. Tiled, it gets the whole screen but keeps drawing the
+-- phone at its own size, so only part of the phone shows. Kept out of the
+-- focused tab group, or floating it floats the whole group.
+hl.window_rule({ match = { class = "^Emulator$" }, group = "barred" })
+hl.window_rule({ match = { class = "^Emulator$" }, float = true })

@@ -18,7 +18,7 @@ return{
         -- scroll = { enabled = true },
         -- statuscolumn = { enabled = true },
         -- words = { enabled = true },
-        bigfile = { enabled = true },
+        bigfile = { enabled = true, line_length = 100000 },
         dashboard = { enabled = true },
         explorer = { enabled = false },
         indent = { enabled = true },
