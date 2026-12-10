@@ -1,0 +1,19 @@
+{
+  "policies": {
+    "DisableAppUpdate": true,
+    "DefaultSerialGuardSetting": 3,
+    "SearchEngines": {
+      "Default": "DuckDuckGo"
+    },
+    "Extensions": {
+      "Install": [
+        "https://addons.mozilla.org/firefox/downloads/file/5316374/ublock_origin-1.77.4.xpi",
+        "https://addons.mozilla.org/firefox/downloads/file/5216077/refined_github-26.11.6.xpi",
+        "https://addons.mozilla.org/firefox/downloads/file/5372002/material_icons_for_github-1.19.0.xpi",
+        "https://addons.mozilla.org/firefox/downloads/file/5059935/dark_mode_webextension-0.5.9.xpi",
+        "https://addons.mozilla.org/firefox/downloads/file/4832210/topaz_sigplusextlite_extension-3.1.15.0.xpi",
+        "https://addons.mozilla.org/firefox/downloads/file/3791089/praisethesun-1.1.xpi"
+      ]
+    }
+  }
+}
