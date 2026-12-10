@@ -25,6 +25,8 @@ user_pref("privacy.history.custom", true);
 user_pref("privacy.clearOnShutdown_v2.formdata", true);
 user_pref("devtools.netmonitor.persistlog", true);
 user_pref("devtools.webconsole.persistlog", true);
+// These only pick the fonts, they do not ship them. On a new machine run
+// "sudo pacman -S ttf-dejavu" first, or Zen falls back to the system fonts.
 user_pref("font.default.x-western", "sans-serif");
 user_pref("font.name.sans-serif.x-western", "DejaVu Sans");
 user_pref("font.name.serif.x-western", "DejaVu Serif");
